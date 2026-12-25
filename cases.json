@@ -9,7 +9,9 @@
     "source": "https://x.com/Aetheron_0x/status/2112961927739785224",
     "prompt_tip": "Skim the flowers for four seconds, roll once over open water, then hold a level horizon for the last three. Specify where the roll ends.",
     "prompt_tip_zh": "先贴花海飞四秒，到开阔湖面再横滚一周。最后三秒保持地平线水平，给旋转写一个明确的终点。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2112961809582026752/img/EJYDI2EzhBWV7WKI.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2112961809582026752/img/EJYDI2EzhBWV7WKI.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Fly a wide FPV camera just above a meadow of violet flowers in clear morning light. At 4 seconds cross the lake shore, roll exactly once clockwise over the water in three seconds, then climb toward the snowy saddle with a level horizon. Keep the reflection aligned with the peaks. One take, wind rushing past the microphone.",
+    "prompt_zh": "10 秒，9:16 画幅。晴朗清晨，用超广角第一视角贴着紫色花海飞行。第 4 秒越过湖岸，在水面上空用 3 秒沿飞行轴顺时针横滚整整一圈，再保持地平线水平，向积雪的山口爬升。雪峰与倒影始终对应。一镜到底，只收掠过麦克风的风声。"
   },
   {
     "id": 381,
@@ -21,7 +23,9 @@
     "source": "https://x.com/yikibug/status/2132007615542464536",
     "prompt_tip": "Orbit the ridge and cue a single spoken line when the drone reaches the subject’s face. Finish the move in silence with arms open.",
     "prompt_tip_zh": "无人机绕山顶人物飞行，转到正面才说一句话。用机位触发表演，最后张开双臂，安静收尾。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131931196842237953/img/tcSFFwyRO3uonGg4.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131931196842237953/img/tcSFFwyRO3uonGg4.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Circle a woman in an ivory jacket on a broad red sandstone terrace at sunrise. Begin behind her left shoulder and arc to a frontal medium shot at a constant distance. As the camera meets her gaze she says “Look at those ridges.” She opens her arms and watches the mist. Keep her feet planted and the wind blowing from the left.",
+    "prompt_zh": "10 秒，9:16 画幅。日出时，一位穿象牙白夹克的女子站在宽阔的丹霞岩台上。无人机从左肩后方开始，保持距离绕到正面中景。视线相接时，她轻声说一句“看那一层层山脊”。随后张开双臂，望向薄雾。双脚位置不变，风始终从左侧吹来。"
   },
   {
     "id": 334,
@@ -33,7 +37,9 @@
     "source": "https://x.com/web3nuan/status/2130486932094451919",
     "prompt_tip": "Start from a reference frame. Separate the move overhead from the final glance; let the camera settle before the expression changes.",
     "prompt_tip_zh": "以参考图为首帧，把越过头顶的运动和抬眼分成两拍。先稳住构图，再让微笑出现。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130486329603661824/img/vFpFoSq1x_WuUtzj.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130486329603661824/img/vFpFoSq1x_WuUtzj.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Follow a woman with a blue scarf along a misty riverside path in Chongqing. Start at waist height, rise above her and roll the camera through one full turn while pointing down. Descend in front of her, steady the skyline, then catch her lifting her eyes and smiling. Keep the scarf blue throughout. Soft river traffic in the distance.",
+    "prompt_zh": "10 秒，9:16 画幅。重庆江边薄雾未散，跟拍一位系蓝围巾的女子沿步道前行。从腰部高度升到头顶，镜头垂直朝下，绕光轴完整转一圈。降到她面前，等天际线稳定，再拍她抬眼微笑。围巾始终为蓝色，远处传来轻微的船声。"
   },
   {
     "id": 346,
@@ -45,7 +51,9 @@
     "source": "https://x.com/JaLLL09877890/status/2130880306982846612",
     "prompt_tip": "Set a low starting height over water. Rise and retreat as the train advances, trading carriage detail for coastline in the final frame.",
     "prompt_tip_zh": "起点贴近水面，列车前进时镜头同时升高和后撤。明确收尾要看海岸线，而不是看清车厢。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130880274401497088/img/lToyRozXewZtIqN8.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130880274401497088/img/lToyRozXewZtIqN8.jpg?name=small",
+    "prompt": "10 seconds, 16:9. Track a yellow two-car train along a coastal bend before sunrise. Begin just above dark blue waves beside the tracks. As the train clears a tunnel, pull back and rise in one smooth diagonal move. End with a thin golden reflection reaching from the sun to the foreground and the train still moving right. Let the wheel rhythm fade into surf.",
+    "prompt_zh": "10 秒，16:9 画幅。黎明前，一列两节黄色小火车沿海岸弯道行驶。开场紧贴铁轨旁的深蓝海浪，列车驶出隧道时，镜头沿斜线平稳升高并后退。结尾让一道金色日光从海平面延伸至前景，列车仍向右移动。车轮节奏渐远，留下海浪声。"
   },
   {
     "id": 317,
@@ -57,7 +65,9 @@
     "source": "https://x.com/JunPan712009/status/2130175733301752021",
     "prompt_tip": "Keep the window viewpoint constant. Let the tunnel exit expose the sunlit peaks instead of cutting to a second landscape shot.",
     "prompt_tip_zh": "锁定车窗视角，让出隧道时的明暗变化揭开群山，不另切风景镜头。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130175705262764032/img/dNv8DXFd6GkA_YnV.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130175705262764032/img/dNv8DXFd6GkA_YnV.jpg?name=small",
+    "prompt": "8 seconds, 16:9. Film through a moving train window with a phone resting against the glass. For two seconds show a dim reflection of a passenger inside a tunnel. The opening briefly blows out, then exposure settles on green karst towers in Yunnan. Nearby poles flash past faster than the distant peaks. Keep the window edge still and the carriage rumble continuous.",
+    "prompt_zh": "8 秒，16:9 画幅。手机贴着行驶中的列车车窗拍摄。头两秒在隧道内，只见玻璃上淡淡的乘客倒影。出洞瞬间短暂过曝，随后曝光恢复，露出云南翠绿的喀斯特峰林。近处电杆迅速掠过，远山缓慢移动。窗框边缘固定，车厢低鸣始终连续。"
   },
   {
     "id": 417,
@@ -69,7 +79,9 @@
     "source": "https://x.com/dd6267368/status/2132449936084193783",
     "prompt_tip": "Track at board height. Reserve slow motion for the jump and keep the puddle reflection visible through landing.",
     "prompt_tip_zh": "贴近滑板高度跟拍，只在腾空时放慢。让水面霓虹倒影一直留到落地，方便看清运动轨迹。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132449846468784128/img/wwFsFeTccd1x3e0l.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132449846468784128/img/wwFsFeTccd1x3e0l.jpg?name=small",
+    "prompt": "8 seconds, 16:9. Track beside a skateboard at axle height on a rainy Seoul street, blue shop lights reflected in a puddle. The rider crouches, pops the tail and clears the water. Slow only the airborne second, keeping the board beneath both shoes. Return to real time as all four wheels land with a sharp clack. Finish on the wake in the reflection.",
+    "prompt_zh": "8 秒，16:9 画幅。首尔雨夜，镜头与滑板轮轴齐高，沿街侧向跟拍，水洼里映出蓝色店灯。滑手屈膝、踩板尾、跃过积水。只在腾空的一秒放慢，板面始终在双脚下方。四轮落地时恢复正常速度，传来清脆撞击声。最后停在被扰动的灯光倒影上。"
   },
   {
     "id": 83,
@@ -81,7 +93,9 @@
     "source": "https://x.com/MuseOnRecord/status/2109178613086163011",
     "prompt_tip": "Lock the overhead view. Give the blade one straight pass, then hold on the gap as the two halves slide apart.",
     "prompt_tip_zh": "固定俯拍，只让刀直线经过一次。刀离开后多留一拍，拍两半沙块滑开形成的缝隙。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109178434652102657/img/WTy6JhDsc6SE2rf7.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109178434652102657/img/WTy6JhDsc6SE2rf7.jpg?name=small",
+    "prompt": "7 seconds, 1:1. Lock a top-down macro camera above a square of cobalt kinetic sand on pale stone. A brass blade enters from the top and presses straight down the center in a single stroke. Rake light from the left across the grainy cut edges. Withdraw the blade and hold for two seconds as the halves settle apart. Close dry scraping sound, no hands in frame.",
+    "prompt_zh": "7 秒，1:1 画幅。固定垂直俯拍，浅色石台上放一块方形钴蓝动力沙。黄铜刀从画面上方进入，沿中线一次切到底。左侧低角度光线照出切口的细小颗粒。抽刀后停留两秒，让两半沙块自然分开。近距离收录干燥的摩擦声，不让手入镜。"
   },
   {
     "id": 85,
@@ -93,7 +107,9 @@
     "source": "https://x.com/MuseOnRecord/status/2108113048703762569",
     "prompt_tip": "Keep the paper grain flat and in focus while petals lift. The stationary texture makes the change in depth legible.",
     "prompt_tip_zh": "让纸纹始终清晰平整，只让花瓣离开纸面。用不动的纹理衬出从平面到立体的变化。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2108111618207055872/img/WNslAioGNYwArDS7.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2108111618207055872/img/WNslAioGNYwArDS7.jpg?name=small",
+    "prompt": "8 seconds, 1:1. Frame a painted red poppy on rough watercolor paper from a low oblique macro angle. A bead of water reaches its center. The painted petals peel up one after another, casting longer shadows while the stem stays flat ink. Keep the camera and paper texture fixed. End on the last translucent petal catching window light, with a faint paper rustle.",
+    "prompt_zh": "8 秒，1:1 画幅。微距低斜角拍摄粗纹水彩纸上的红色虞美人。一滴水滚到花心，画中的花瓣由内向外依次翘起，投影渐长，花茎仍是平面的墨迹。镜头和纸纹保持不动。最后一片半透明花瓣接住窗光，伴随很轻的纸张摩擦声。"
   },
   {
     "id": 87,
@@ -105,7 +121,9 @@
     "source": "https://x.com/MuseOnRecord/status/2108695877258731788",
     "prompt_tip": "Give the candle a 90° turn and the camera a slow push. Use a mark in the wood to distinguish the two movements.",
     "prompt_tip_zh": "让蜡烛只转九十度，镜头只缓慢推进。留下桌面木纹作参照，区分物体旋转与相机移动。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2108695777526861824/img/4D5oraCjrw-JlbH7.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2108695777526861824/img/4D5oraCjrw-JlbH7.jpg?name=small",
+    "prompt": "8 seconds, 4:5. Shoot a lit amber candle on a walnut table against charcoal linen. Rotate only the ceramic holder a quarter turn so a small carved moon comes into view. Push the camera forward slowly without orbiting. Let warm wax gather around the wick and light skim the glaze. End with the moon centered and the flame still lit. Quiet room tone.",
+    "prompt_zh": "8 秒，4:5 画幅。炭灰亚麻布前，胡桃木桌上点着一支琥珀色蜡烛。只让陶瓷烛杯转动四分之一圈，逐渐露出刻在杯身的小月亮。镜头缓慢直推，不环绕。暖色烛蜡在灯芯周围聚集，侧光掠过釉面。结尾月亮居中，火焰不熄，只留安静的室内底噪。"
   },
   {
     "id": 111,
@@ -117,7 +135,9 @@
     "source": "https://x.com/MuseOnRecord/status/2112546217443860523",
     "prompt_tip": "Pick a starting point for the ice and describe branching growth away from it. Backlight the edges against a warmer room.",
     "prompt_tip_zh": "指定冰晶起点，再写枝杈向外蔓延的方向。用冷色逆光勾边，让暖色室内背景透过空隙。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2112546033242689536/img/v-nZ41cKRYxl7rxy.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2112546033242689536/img/v-nZ41cKRYxl7rxy.jpg?name=small",
+    "prompt": "9 seconds, 16:9. Make a fixed extreme macro time-lapse of a cold window at dawn. Start with one crystal in the lower left. Branching needles grow toward the upper right around a clear oval of glass. Blue backlight outlines the ice while an amber lamp stays out of focus behind it. Stop just before the branches meet. No camera drift or falling snow.",
+    "prompt_zh": "9 秒，16:9 画幅。固定超微距延时拍摄黎明时冰冷的窗玻璃。左下角先出现一枚冰晶，针状分枝朝右上生长，绕过一块椭圆形透明区域。蓝色逆光勾出冰缘，窗后琥珀色台灯始终虚焦。两束冰枝即将相遇时结束。镜头不漂移，不加飘雪。"
   },
   {
     "id": 355,
@@ -129,7 +149,9 @@
     "source": "https://x.com/ke_yi85889/status/2131054071293567002",
     "prompt_tip": "Use the reference for identity only. Place the mirror just beside the lens and keep the gaze there throughout the lip-balm stroke.",
     "prompt_tip_zh": "参考图只锁定人物，不沿用背景。把镜子设在镜头旁边，涂润唇膏时视线始终落在同一点。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131054006990741504/img/V2p5pbrY2recKIlb.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131054006990741504/img/V2p5pbrY2recKIlb.jpg?name=small",
+    "prompt": "8 seconds, 9:16. Shoot a close side portrait at a bathroom window in diffuse morning light. A woman watches a mirror just right of the lens. She uncaps a balm, draws it once across her lower lip, closes her lips gently and lowers the tube. Focus follows the balm tip back to her eye. Keep her gaze off camera and retain natural skin texture. One small cap click.",
+    "prompt_zh": "8 秒，9:16 画幅。浴室窗边，柔和晨光下拍摄女子侧脸近景。她注视镜头右侧画外的镜子，拔开润唇膏，在下唇轻轻划过一次，抿唇后放下膏管。焦点从膏体尖端回到眼睛。视线全程不看镜头，保留真实皮肤纹理，开盖时有一声轻响。"
   },
   {
     "id": 159,
@@ -141,7 +163,9 @@
     "source": "https://x.com/ib7qve/status/2120817685361721390",
     "prompt_tip": "Frame the reader from the chest up. Limit movement to one raised hand and a slight pause before speaking again.",
     "prompt_tip_zh": "胸部以上正面构图，只安排一次缓慢抬手。把停顿放在下一句之前，让手势带出语气变化。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2120817632287014912/img/ZmTwuC2Z5jMmFP8U.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2120817632287014912/img/ZmTwuC2Z5jMmFP8U.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Hold a chest-up portrait of an elderly fortune-teller in a faded indigo robe. A candle lights one cheek against a dark wooden screen. She studies a card below frame, raises her right palm and waits a beat. Looking straight ahead she whispers “Wait for the rain to stop.” Finish on her slow exhale. Keep the camera still and the shadows soft.",
+    "prompt_zh": "10 秒，9:16 画幅。固定胸像构图，一位穿褪色靛蓝长袍的年迈占卜师坐在深色木屏风前。烛光照亮半边脸。她低头端详画外的牌，抬起右手掌，停顿一拍。随后直视前方，轻声说“等雨停了再走”。镜头停在她缓慢呼气的瞬间，阴影柔和。"
   },
   {
     "id": 105,
@@ -153,7 +177,9 @@
     "source": "https://x.com/Fankoai/status/2110173750755041326",
     "prompt_tip": "Leave the banks as dry brush marks. Animate the reflection and the boat so the scene moves without losing the paper surface.",
     "prompt_tip_zh": "岸边保留干笔笔触，只让月影和小舟流动。把静止区写进提示词，避免整张纸一起变形。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109859980761587712/img/c8xKOyfBGajGjKCP.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109859980761587712/img/c8xKOyfBGajGjKCP.jpg?name=small",
+    "prompt": "10 seconds, 16:9. Animate a moonlit river on absorbent rice paper. Leave dry black mountain strokes and a pale circular moon completely still. A scholar in a narrow skiff drifts from right to left. Each dip of the oar breaks the moon reflection into silver ink threads that slowly reunite. Hold the wide frame. Only water and a distant night bird are heard.",
+    "prompt_zh": "10 秒，16:9 画幅。让宣纸上的月夜江景动起来。远山的枯笔和留白的圆月完全静止。一位文士乘窄舟从右向左漂过，每次船桨入水，月影就散成银色细丝，再缓缓聚拢。保持固定远景，只听见水声和远处夜鸟的鸣叫。"
   },
   {
     "id": 306,
@@ -165,7 +191,9 @@
     "source": "https://x.com/1984DeJiuCai/status/2129910262761435431",
     "prompt_tip": "Anchor the foreground with a yellow raincoat. Send rain down and luminous jellyfish up, then widen to reveal the swarm.",
     "prompt_tip_zh": "用黄色雨衣固定前景，让雨向下、水母向上。最后扩大视野，才交代整群水母的规模。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129909856576651264/img/5w1a9gDN1gHhxj-B.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129909856576651264/img/5w1a9gDN1gHhxj-B.jpg?name=small",
+    "prompt": "10 seconds, 16:9. Begin behind a yellow raincoat on a high rooftop at night. In a stylized 3D city, rain falls past the lens while a translucent jellyfish floats upward from below the parapet. Its violet glow travels over wet concrete. Tilt up and widen to reveal dozens above the towers. Keep the figure still against the opposing movements. Soft rain and electrical hum.",
+    "prompt_zh": "10 秒，16:9 画幅。夜晚高楼屋顶，从黄色雨衣背后开场。风格化三维城市中，雨滴从镜头前落下，一只半透明水母从女儿墙下缓缓升起，紫光扫过潮湿水泥地。镜头上仰拉宽，露出楼群上方的水母群。人物静止，衬托两种相反运动。保留雨声与电流低鸣。"
   },
   {
     "id": 184,
@@ -177,7 +205,9 @@
     "source": "https://x.com/orot747701/status/2123023742238445829",
     "prompt_tip": "Keep a phone still at street level. Reveal the tentacles behind roofs one at a time so their overlap establishes distance.",
     "prompt_tip_zh": "街边手机机位不动，让触手依次从屋顶后方出现。用遮挡关系表现远近，不靠变焦制造巨大感。",
-    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2123023717311582208/pu/img/ixkf0_CFKaGZ7cub.jpg?name=small"
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2123023717311582208/pu/img/ixkf0_CFKaGZ7cub.jpg?name=small",
+    "prompt": "9 seconds, 9:16. Record a harbor from a stationary phone beside a ferry stop at sunset. Keep a bicycle and roofline in the foreground. One enormous octopus arm curls up behind a crane, followed by another farther out. A dark mantle rises last, briefly blocking the orange sun. Keep buildings rigid and distant gulls tiny. A ferry horn sounds once.",
+    "prompt_zh": "9 秒，9:16 画幅。日落时把手机固定在渡轮站旁拍摄港口。前景保留自行车和屋檐线。一条巨大的章鱼触手从起重机后卷起，另一条在更远处出现。最后深色躯体升起，短暂遮住橙色落日。建筑保持稳定，远处海鸥显得极小。渡轮鸣笛一次。"
   },
   {
     "id": 195,
@@ -189,7 +219,9 @@
     "source": "https://x.com/orot747701/status/2124110226508902889",
     "prompt_tip": "Raise the lantern slowly above the skyline. Ask its warm spill to travel across windows as it climbs.",
     "prompt_tip_zh": "让灯笼缓慢越过天际线，同时写出暖光如何依次扫过窗户，让环境回应光源的位置。",
-    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2124110203155079170/pu/img/torbF91MYICuWJnG.jpg?name=small"
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2124110203155079170/pu/img/torbF91MYICuWJnG.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Frame two rows of apartment blocks from a quiet lane at blue hour. A huge red paper lantern rises between the roofs. Its warm light moves from lower balconies to upper windows while a tassel trails in the breeze. Keep the phone locked in portrait orientation. End with the lantern clear of the rooftops and the street cool again. Distant evening traffic.",
+    "prompt_zh": "10 秒，9:16 画幅。蓝调时刻，从安静小巷仰拍两排公寓。一盏巨大的红纸灯笼从屋顶之间升起，暖光由低层阳台依次移向高层窗户，流苏随风轻摆。手机竖屏固定不动。灯笼完全越过屋脊时，街道重新回到冷色。远处传来晚间车流声。"
   },
   {
     "id": 455,
@@ -201,7 +233,9 @@
     "source": "https://x.com/aDimensionDoor/status/2133842011450962223",
     "prompt_tip": "Plan three practical-effects setups in the same cartoon space. Break motion at each cut but repeat one prop to connect the shots.",
     "prompt_tip_zh": "在同一个卡通空间安排三组实体特效。每次跳切打断动作，但保留同一件道具串起场景。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133841959626407937/img/ep6qMB93CGaWpR45.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133841959626407937/img/ep6qMB93CGaWpR45.jpg?name=small",
+    "prompt": "12 seconds, 4:3. Shoot three four-second practical-effects shots on grainy 1980s film. A scientist opens a painted door onto a flat cartoon sky. Jump cut to her walking sideways along a tiled wall. Cut again to a miniature room folding shut around her. A red desk lamp appears in every setup. Use visible strings, abrupt framing changes and a low mechanical buzz.",
+    "prompt_zh": "12 秒，4:3 画幅。用八十年代颗粒胶片质感拍三段各四秒的实景特效。科学家推开彩绘门，门外是平面的卡通天空。跳切到她沿瓷砖墙横向行走。再切到一间微缩房屋在她身边折叠合拢。每段都出现同一盏红台灯。保留吊线痕迹、突变的构图和机械低鸣。"
   },
   {
     "id": 119,
@@ -213,7 +247,9 @@
     "source": "https://x.com/Fankoai/status/2110264341182497186",
     "prompt_tip": "Establish an ordinary refrigerator first. Give only the carton a speaking face and leave the other packages still.",
     "prompt_tip_zh": "先交代普通冰箱内部，只让牛奶盒长出会说话的脸。其他包装保持静止，突出笑点。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109860231962640384/img/PFpmUF8J4YrTRsKY.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109860231962640384/img/PFpmUF8J4YrTRsKY.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Look into an open refrigerator at shelf level. A dented blue milk carton blinks under the cold lamp. It leans toward the camera and mutters “You remembered the cake but forgot me?” A hand takes the cake. The carton sighs and sinks back. Keep every other item still until touched. End as the door seals and the light goes out.",
+    "prompt_zh": "10 秒，9:16 画幅。从搁板高度平视打开的冰箱。冷灯下，一个压瘪的蓝色牛奶盒眨了眨眼，向镜头探身嘟囔“记得蛋糕，怎么不记得我？”一只手拿走蛋糕，牛奶盒叹气缩回去。其他食物在被碰到前保持静止。冰箱门合拢，灯熄灭收尾。"
   },
   {
     "id": 179,
@@ -225,7 +261,9 @@
     "source": "https://x.com/orot747701/status/2122558672328950037",
     "prompt_tip": "Fix the aerial framing from excavation to glazing. Keep the surrounding streets unchanged while the construction stages advance.",
     "prompt_tip_zh": "从开挖到安装玻璃始终固定航拍构图。周边街道不变，用工序的推进表现时间压缩。",
-    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2122558639860797440/pu/img/kzsFvVFtrb0BUd4Q.jpg?name=small"
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2122558639860797440/pu/img/kzsFvVFtrb0BUd4Q.jpg?name=small",
+    "prompt": "12 seconds, 16:9. Create a locked aerial time-lapse of a downtown building site around a circular plaza. Spend three seconds each on excavation, concrete floors climbing, glass panels closing the facade and cranes leaving. Keep an old clock tower fixed at the left edge. Small traffic streaks circle below. Finish at dusk as office lights switch on floor by floor.",
+    "prompt_zh": "12 秒，16:9 画幅。固定航拍市中心圆形广场旁的工地，制作建筑延时。开挖地基、混凝土楼层升高、玻璃幕墙封闭、吊车撤场各占三秒。左边缘的老钟楼位置不变，底部车流绕行形成短光轨。黄昏收尾，办公楼灯光逐层亮起。"
   },
   {
     "id": 365,
@@ -237,7 +275,9 @@
     "source": "https://x.com/shauan666/status/2131258276721618985",
     "prompt_tip": "Maintain one walking tempo and a constant subject size. Change foliage and clothing at footfalls rather than restarting the walk.",
     "prompt_tip_zh": "保持步频和人物占比，在脚落地时改变树叶与衣着。换季不重启动作，步伐就能连接四段时间。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131258193523408896/img/ti-Segx5kg555hYd.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131258193523408896/img/ti-Segx5kg555hYd.jpg?name=small",
+    "prompt": "12 seconds, 9:16. Track backward at walking speed in front of a woman on a straight tree-lined path. Every third second match a footfall to a seasonal change: pink blossoms become summer leaves, then amber foliage, then snow. Keep her face, stride and red satchel unchanged as her coat thickens. End on a visible breath. Let birdsong give way to snow crunch.",
+    "prompt_zh": "12 秒，9:16 画幅。沿笔直林荫路匀速后退，正面跟拍一位步行的女子。每隔三秒，借脚落地的瞬间换季：粉色花朵变为盛夏绿叶，再转成金秋，最后积雪覆盖。外套逐渐加厚，脸、步幅和红挎包保持一致。以一口白气收尾，鸟鸣渐变为踩雪声。"
   },
   {
     "id": 378,
@@ -249,7 +289,9 @@
     "source": "https://x.com/PipiPipiaocw/status/2131774712770654590",
     "prompt_tip": "Cut between tiles, bamboo and a stone bridge. Keep rain audible across every cut and end on ripples rather than a fade.",
     "prompt_tip_zh": "屋瓦、竹叶、石桥之间用硬切，让雨声跨镜不断。收在水面涟漪上，不用淡出。",
-    "poster": "https://pbs.twimg.com/media/HZWVvYKbkAA6m2R.jpg?name=small"
+    "poster": "https://pbs.twimg.com/media/HZWVvYKbkAA6m2R.jpg?name=small",
+    "prompt": "12 seconds, 16:9. Film an empty Suzhou garden under steady rain in four equal shots. Slide along wet roof tiles, cut to droplets bending bamboo leaves, look through a round gate toward a stone bridge, then pull back from a pond dotted with ripples. Use hard cuts and continuous rain sound. Muted greens, overcast light, no people or fades.",
+    "prompt_zh": "12 秒，16:9 画幅。连绵细雨中的苏州园林，四段等长空镜。先沿湿润的屋瓦横移，硬切到雨珠压弯竹叶，再透过月洞门看石桥，最后从涟漪密布的池面缓慢拉远。镜头之间雨声连续。绿色低饱和，阴天漫射光，全程无人，不淡出。"
   },
   {
     "id": 352,
@@ -261,7 +303,9 @@
     "source": "https://x.com/xvduoqiang/status/2130989320089596211",
     "prompt_tip": "Follow the hiker with a long lens. Give the pole taps and rain separate sounds; end after the distant flash but before thunder.",
     "prompt_tip_zh": "长焦跟拍登山者，分开写杖尖触岩和雨打衣料的声音。远处闪电亮起后、雷声传来前结束。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130987911126360064/img/on7uwz64csXZUc2p.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130987911126360064/img/on7uwz64csXZUc2p.jpg?name=small",
+    "prompt": "9 seconds, 16:9. Follow a lone hiker in a dark shell through sleet on a mountain pass at night. Use a handheld long lens from behind the right shoulder. The hiker plants a pole, slips half a step and recovers. A distant flash briefly reveals the entire ridge. Cut to black before thunder arrives. Separate the metallic pole taps from the patter on fabric.",
+    "prompt_zh": "9 秒，16:9 画幅。深夜雪山垭口，雨夹雪迎面吹来。手持长焦从右肩后方跟拍穿深色冲锋衣的独行者。他撑下登山杖，脚底滑了半步又站稳。远处一道闪电短暂照亮整条山脊，在雷声传来前切黑。清晰区分杖尖撞岩的金属声和雨点击打衣料的声音。"
   },
   {
     "id": 426,
@@ -273,7 +317,9 @@
     "source": "https://x.com/Alaricgw/status/2132561861728211402",
     "prompt_tip": "Look across the ridge from the side. Let headlamps catch nearby snow while both drops disappear into darkness.",
     "prompt_tip_zh": "从侧面横看山脊，让头灯只照亮近处飞雪。两侧坡面都沉入黑暗，用有限的可见范围表现高度。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132561830426079232/img/lRvVMPlT_HlD8fiw.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132561830426079232/img/lRvVMPlT_HlD8fiw.jpg?name=small",
+    "prompt": "8 seconds, 16:9. At blue hour on a narrow Himalayan ridge, frame two climbers in profile against a deep cobalt sky. Their headlamps reveal snow blowing horizontally. Pan gently with the leader as she turns her head and briefly lights the drop beside her boots. Preserve grain in the shadows. No fill light, only gusts and muffled breathing.",
+    "prompt_zh": "8 秒，16:9 画幅。喜马拉雅山脊黎明前的蓝调时刻，两名登山者侧身映在深蓝天空下。头灯照出横向飞舞的雪粒。轻轻摇镜跟随领队，她转头时光束短暂扫过靴子旁的断崖。暗部保留颗粒，不加补光，只听见阵风和隔着面罩的呼吸。"
   },
   {
     "id": 324,
@@ -285,7 +331,9 @@
     "source": "https://x.com/mycloudtoken/status/2130295599534846232",
     "prompt_tip": "Place a yak close to the lens, a walker halfway up the lane and peaks beyond. Give each plane a different speed.",
     "prompt_tip_zh": "近处放牦牛，中景行人沿坡走远，远山不动。分层指定运动速度，让纵深自然出现。",
-    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2130295534598701056/pu/img/WravdhSaKFlWmMua.jpg?name=small"
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2130295534598701056/pu/img/WravdhSaKFlWmMua.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Set a shoulder-height camera beside a black yak on a sloped stone lane in a Tibetan town. The yak flicks one ear near the lens. Beyond it a herder walks uphill between limewashed walls. Flags stir above painted windows while a distant snowy peak remains fixed. Ease forward one step at the end. Soft hoof sounds and a single bell.",
+    "prompt_zh": "10 秒，9:16 画幅。藏区小镇的石板坡道上，镜头架在黑牦牛旁，与人肩齐高。近处牦牛轻抖一只耳朵，中景牧人沿白墙间的小路上坡。彩绘窗户上方的经幡迎风轻动，远处雪峰不动。最后镜头向前挪一步，留下蹄声和一声铃响。"
   },
   {
     "id": 313,
@@ -297,7 +345,9 @@
     "source": "https://x.com/aisima2046/status/2129999632185074137",
     "prompt_tip": "Map five cuts to the ball’s path. Track which side it leaves on, then replace the ball with an open palm in the last close-up.",
     "prompt_tip_zh": "按篮球路线分配五个镜头，记清每次出画方向。最后一次靠近镜头的换成手掌，完成击掌。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129909539801903104/img/D_r8apYKBT6SoFEY.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129909539801903104/img/D_r8apYKBT6SoFEY.jpg?name=small",
+    "prompt": "10 seconds, 16:9. Cut five two-second shots on a blue basketball court: wide shot of a player catching an orange ball, low close-up of one bounce, side view of the ball rolling right, close-up of the player laughing, then a palm reaching for a high five. Match the ball direction across cuts and leave it off screen after it exits. Sync cuts to court sounds.",
+    "prompt_zh": "10 秒，16:9 画幅。蓝色篮球场上拍五个各两秒的镜头：全景接住橙色篮球，低机位特写一次运球，侧面拍球向右滚出画面，近景拍球员笑起来，最后手掌伸向镜头邀人击掌。剪辑时保持球的方向一致，出画后不再出现。用球场现场声卡住切点。"
   },
   {
     "id": 301,
@@ -309,7 +359,9 @@
     "source": "https://x.com/paipiange/status/2129816952256467454",
     "prompt_tip": "Begin with the crowd sharp in the reference frame. Pull focus to the eyes before moving closer; turn away only after focus lands.",
     "prompt_tip_zh": "首帧让背景人群清晰，先把焦点移到眼睛，再缓慢靠近。等眼神清晰后才转身离开。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129816918613991424/img/SB3vVU4Z-vuu8ivU.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129816918613991424/img/SB3vVU4Z-vuu8ivU.jpg?name=small",
+    "prompt": "10 seconds, 16:9. At dusk, frame an out-of-focus woman against a sharp line of commuters. Hold for two seconds, then rack focus slowly to her eyes without moving the camera. Once her eyelashes resolve, push closer as she lowers her gaze and turns into the crowd. End on the back of her coat. Keep the streetlights warm and exposure constant.",
+    "prompt_zh": "10 秒，16:9 画幅。暮色街头，前景女子失焦，身后的通勤人群清晰。停两秒，机位不动，缓慢把焦点移到她的眼睛。睫毛清晰后才轻轻推进，她垂下视线，转身走入人群。最后停在她的外套背面。街灯偏暖，全程曝光稳定。"
   },
   {
     "id": 332,
@@ -321,7 +373,9 @@
     "source": "https://x.com/yikibug/status/2130461172595830891",
     "prompt_tip": "Separate smelling, biting and speaking. Keep the bite mark visible when the roll returns to frame to preserve continuity.",
     "prompt_tip_zh": "把闻香、咬下、说话拆成三拍。面包再次入画时保留缺口，用道具状态维持连续性。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130446300537819136/img/-SKWcUozo5bYUH7c.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130446300537819136/img/-SKWcUozo5bYUH7c.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Record a handheld breakfast selfie by a bakery window. A woman lifts a salted roll, smells it and takes a single bite from the left end. She chews quietly before saying “Still warm.” Lower the roll, then show the same missing bite as she glances outside. Morning side light, slight phone sway, paper bag rustle and no speech while chewing.",
+    "prompt_zh": "10 秒，9:16 画幅。早晨面包店窗边，手持手机自拍。一位女子举起海盐卷闻香，从左端咬下一口，安静嚼完才说“还是热的”。面包短暂放低，她望向窗外时再举起，左端仍保留同一处缺口。晨光从侧面照入，画面随手轻晃，纸袋沙沙作响，咀嚼时不说话。"
   },
   {
     "id": 464,
@@ -333,7 +387,9 @@
     "source": "https://x.com/nuruk_log/status/2134657073799733529",
     "prompt_tip": "Hold a photo pose until an off-camera friend reveals the recording. Leave a silent beat between realization and laughter.",
     "prompt_tip_zh": "先维持拍照姿势，等画外朋友提醒正在录像。从反应过来到笑出声之间，留半拍空白。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2134657012814516224/img/SgpAgSXs1ckNblp2.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2134657012814516224/img/SgpAgSXs1ckNblp2.jpg?name=small",
+    "prompt": "9 seconds, 9:16. Film a friend at a Paris pavement café on a phone in late afternoon. She holds a photo pose with a small espresso cup near her chin. After three seconds a voice behind the phone says “It’s a video.” She blinks, pauses, then laughs and sets the cup down. Let the camera dip with the filmer’s laughter. Keep street chatter natural.",
+    "prompt_zh": "9 秒，9:16 画幅。午后巴黎街边咖啡馆，手机拍摄坐在对面的朋友。她把浓缩咖啡杯举到下巴旁，保持拍照姿势。第三秒，画外传来一句“这是录像”。她眨眼，愣半拍，随后笑着把杯子放回桌上。拍摄者也笑了，手机轻轻下沉。保留自然的街边交谈声。"
   },
   {
     "id": 453,
@@ -345,7 +401,9 @@
     "source": "https://x.com/BtcK241918/status/2133832563102003466",
     "prompt_tip": "Keep both eyelines off camera in an 85 mm two-shot. Use incense drifting through window light as a quiet measure of time.",
     "prompt_tip_zh": "用 85 毫米双人近景，两人视线都避开镜头。让香烟缓慢穿过窗光，为静止构图提供时间线索。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133831899588259840/img/UlEOmrPlInYRdJr1.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133831899588259840/img/UlEOmrPlInYRdJr1.jpg?name=small",
+    "prompt": "10 seconds, 16:9. Hold an 85 mm two-shot in a Shang dynasty palace set. Two court officials face each other beside a worn timber pillar. Lattice light crosses a bronze burner. One official slides a jade token across the table; the other stops it with two fingers and looks up. Keep both faces in the same focus plane. Incense drifts steadily through the silent pause.",
+    "prompt_zh": "10 秒，16:9 画幅。商代宫殿布景中，用 85 毫米镜头固定拍双人近景。两位官员隔桌相对，身旁是磨损的木柱，窗格光落在青铜香炉上。一人沿桌面推来玉牌，另一人用两指按住，再抬眼。两张脸保持在同一焦平面。停顿时无人说话，细烟持续穿过光束。"
   },
   {
     "id": 224,
@@ -357,6 +415,8 @@
     "source": "https://x.com/7998l201/status/2126512347233526096",
     "prompt_tip": "Tie camera recoil to the splash. Hold still for the innocent look, then introduce running shake only when the chase begins.",
     "prompt_tip_zh": "水溅到镜头时才后仰。装无辜时稳住，等对方跑开再引入追赶的颠簸，让相机也参与表演。",
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2126511765315792897/img/xy4vVSzz0GsFQDei.jpg?name=small"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2126511765315792897/img/xy4vVSzz0GsFQDei.jpg?name=small",
+    "prompt": "10 seconds, 9:16. Shoot a first-person phone clip on a wet woodland path after rain. A friend steps into a puddle beside the camera. Recoil at the splash, leaving two droplets on the lens. Hold still as she feigns innocence, then follow her running away laughing. Introduce footstep shake only once the chase begins. Keep the same path and overcast light throughout.",
+    "prompt_zh": "10 秒，9:16 画幅。雨后林间小路，手机第一视角拍摄。同行的朋友一脚踩进镜头旁的水洼。水花溅起时镜头向后缩，镜片上留下两滴水。她装作无辜时稳住机位，等她笑着转身跑开再追上去。只有追赶开始后才出现脚步颠簸。全程保持同一条小路和阴天光线。"
   }
 ]

@@ -47,10 +47,12 @@ function showDetail(items) {
     document.title = `${title.textContent} | Muse Video Prompts`;
     $('.eyebrow').textContent = `${field(item, 'category')} / ${index + 1} of ${items.length}`;
     $('#back').textContent = t('← All shots', '← 返回画廊');
-    $('.prompt-head h2').textContent = t('Prompt exercise', '提示词练习');
-    $('.copy').textContent = t('Copy both', '复制双语');
+    $('.prompt-head h2').textContent = t('Full prompt', '完整提示词');
+    $('.prompt-text').textContent = field(item, 'prompt');
+    $('.copy').textContent = t('Copy prompt', '复制提示词');
+    $('#credit').textContent = t('Written for this gallery, not the creator’s original prompt.', '本站独立编写的复现版本，非视频作者原文。');
     $('.dialog-links a').textContent = `@${item.creator} · ${t('Open original on X', '在 X 查看原帖')} ↗`;
-    $('.footer').textContent = t('Videos belong to their creators. Exercises are original suggestions, not verbatim prompts.', '视频归原作者所有。提示词练习为独立撰写的创作建议，不是原帖逐字转录。');
+    $('.footer').textContent = t('Videos belong to their creators. Prompts are independently written for this gallery.', '视频归原作者所有，提示词由本站独立编写。');
     for (const [selector, offset, arrow] of [['#prev', -1, '←'], ['#next', 1, '→']]) {
       const other = items[(index + offset + items.length) % items.length];
       const link = $(selector);
@@ -61,12 +63,10 @@ function showDetail(items) {
   bindLanguage(renderDetail);
   const link = $('.dialog-links a');
   link.href = item.source;
-  const text = `${item.title}\n${item.prompt_tip}\n\n${item.title_zh}\n${item.prompt_tip_zh}`;
-  $('.prompt-text').textContent = text;
   const copy = $('.copy');
   copy.onclick = async () => {
     try {
-      await navigator.clipboard.writeText(text);
+      await navigator.clipboard.writeText(field(item, 'prompt'));
       copy.textContent = t('Copied', '已复制');
     } catch {
       window.getSelection().selectAllChildren($('.prompt-text'));
@@ -95,7 +95,7 @@ function init(items) {
   function filter() {
     const term = search.value.trim().toLowerCase().replace(/^@/, '');
     const results = items.filter(item => (!category || item.category === category) &&
-      [item.title, item.title_zh, item.creator, item.prompt_tip, item.prompt_tip_zh, item.category, item.category_zh]
+      [item.title, item.title_zh, item.creator, item.prompt, item.prompt_zh, item.category, item.category_zh]
         .some(value => value.toLowerCase().includes(term)));
     $('#grid').replaceChildren(...results.map(card));
     $('#count').textContent = results.length ? t(`${results.length} shots`, `${results.length} 个镜头`) :
@@ -104,11 +104,11 @@ function init(items) {
   function render() {
     document.documentElement.lang = zh ? 'zh-CN' : 'en';
     $('#language').textContent = t('中文', 'English');
-    $('.eyebrow').textContent = t('Muse Video / 30 shot studies', 'Muse Video / 30 个镜头练习');
+    $('.eyebrow').textContent = t('Muse Video / 30 prompts', 'Muse Video / 30 组提示词');
     $('h1').innerHTML = t('Direct the<br>motion.', '用文字<br>调度镜头');
-    $('.hero-copy p:last-child').textContent = t('Explore 30 creator videos. Open a shot to watch the original post and copy a bilingual prompting exercise.', '从 30 个案例中挑选镜头，观看创作者的 X 原帖，复制中英双语提示词练习。');
+    $('.hero-copy p:last-child').textContent = t('Explore 30 creator videos. Open a shot to watch the original post and copy a full prompt in English or Chinese.', '精选 30 个视频案例。打开详情页观看原帖，切换中英文，复制完整提示词。');
     $('.hero-caption').textContent = `▶ ${field(feature, 'title')}`;
-    $('.footer').textContent = t('Videos belong to their creators. Exercises are original suggestions, not verbatim prompts.', '视频归原作者所有。提示词练习为独立撰写的创作建议，不是原帖逐字转录。');
+    $('.footer').textContent = t('Videos belong to their creators. Prompts are independently written for this gallery.', '视频归原作者所有，提示词由本站独立编写。');
     search.placeholder = t('Search prompts or creators', '搜索提示词或作者');
     search.setAttribute('aria-label', search.placeholder);
     $('#filters').replaceChildren();
@@ -131,6 +131,6 @@ function init(items) {
   bindLanguage(render);
 }
 
-fetch('cases.json').then(response => response.json()).then(detail ? showDetail : init, () => {
+fetch('cases.json?v=3').then(response => response.json()).then(detail ? showDetail : init, () => {
   $('#count').textContent = t('Could not load the gallery. Reload this page.', '案例加载失败，请刷新页面。');
 });

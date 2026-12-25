@@ -2,15 +2,17 @@
 
 [English](README.md) · 简体中文 · **[打开视频画廊](https://zty5678.github.io/awesome-muse-video-prompts/)**
 
-30 个 Muse Video 镜头练习。每条都附创作者原帖和独立撰写的提示词拆解。复现时每次只改变一个变量：运镜、节奏、光线或动作。
+精选 30 个 Muse Video 案例。点击封面或标题，在详情页查看创作者原帖和独立编写的中英文完整提示词。
+
+**想自己制作 Muse Video？** 可以使用 [ImgStyler Muse AI 视频生成器](https://imgstyler.com/muse-ai-video-generator)，最长支持 **30 秒**。
 
 [运镜路线](#运镜路线) · [微距与细节](#微距与细节) · [超现实场景](#超现实场景) · [时间与空间](#时间与空间) · [表演节奏](#表演节奏)
 
-[下载案例索引 (JSON / CSV)](https://github.com/zty5678/awesome-muse-video-prompts/releases/tag/v1.0.0) · 点击封面或标题打开详情页，查看视频和双语练习。部分 X 原帖可能需要登录。
+[下载案例索引 (JSON / CSV)](https://github.com/zty5678/awesome-muse-video-prompts/releases/tag/v1.0.0) · 部分 X 原帖可能需要登录。
 
 ## 运镜路线
 
-| 视频详情 | 提示词练习 |
+| 视频详情 | 镜头要点 |
 | --- | --- |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2112961809582026752/img/EJYDI2EzhBWV7WKI.jpg?name=small" width="200" alt="高山湖横滚">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=107)<br>[高山湖横滚](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=107)<br>@Aetheron_0x | 先贴花海飞四秒，到开阔湖面再横滚一周。最后三秒保持地平线水平，给旋转写一个明确的终点。 |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2131931196842237953/img/tcSFFwyRO3uonGg4.jpg?name=small" width="200" alt="丹霞山顶环拍">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=381)<br>[丹霞山顶环拍](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=381)<br>@yikibug | 无人机绕山顶人物飞行，转到正面才说一句话。用机位触发表演，最后张开双臂，安静收尾。 |
@@ -21,7 +23,7 @@
 
 ## 微距与细节
 
-| 视频详情 | 提示词练习 |
+| 视频详情 | 镜头要点 |
 | --- | --- |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2109178434652102657/img/WTy6JhDsc6SE2rf7.jpg?name=small" width="200" alt="动力沙切面">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=83)<br>[动力沙切面](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=83)<br>@MuseOnRecord | 固定俯拍，只让刀直线经过一次。刀离开后多留一拍，拍两半沙块滑开形成的缝隙。 |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2108111618207055872/img/WNslAioGNYwArDS7.jpg?name=small" width="200" alt="纸上开花">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=85)<br>[纸上开花](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=85)<br>@MuseOnRecord | 让纸纹始终清晰平整，只让花瓣离开纸面。用不动的纹理衬出从平面到立体的变化。 |
@@ -32,7 +34,7 @@
 
 ## 超现实场景
 
-| 视频详情 | 提示词练习 |
+| 视频详情 | 镜头要点 |
 | --- | --- |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2109859980761587712/img/c8xKOyfBGajGjKCP.jpg?name=small" width="200" alt="水墨月夜">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=105)<br>[水墨月夜](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=105)<br>@Fankoai | 岸边保留干笔笔触，只让月影和小舟流动。把静止区写进提示词，避免整张纸一起变形。 |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129909856576651264/img/5w1a9gDN1gHhxj-B.jpg?name=small" width="200" alt="屋顶水母">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=306)<br>[屋顶水母](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=306)<br>@1984DeJiuCai | 用黄色雨衣固定前景，让雨向下、水母向上。最后扩大视野，才交代整群水母的规模。 |
@@ -43,7 +45,7 @@
 
 ## 时间与空间
 
-| 视频详情 | 提示词练习 |
+| 视频详情 | 镜头要点 |
 | --- | --- |
 | [<img src="https://pbs.twimg.com/ext_tw_video_thumb/2122558639860797440/pu/img/kzsFvVFtrb0BUd4Q.jpg?name=small" width="200" alt="高楼拔地而起">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=179)<br>[高楼拔地而起](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=179)<br>@orot747701 | 从开挖到安装玻璃始终固定航拍构图。周边街道不变，用工序的推进表现时间压缩。 |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2131258193523408896/img/ti-Segx5kg555hYd.jpg?name=small" width="200" alt="走过四季">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=365)<br>[走过四季](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=365)<br>@shauan666 | 保持步频和人物占比，在脚落地时改变树叶与衣着。换季不重启动作，步伐就能连接四段时间。 |
@@ -54,7 +56,7 @@
 
 ## 表演节奏
 
-| 视频详情 | 提示词练习 |
+| 视频详情 | 镜头要点 |
 | --- | --- |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129909539801903104/img/D_r8apYKBT6SoFEY.jpg?name=small" width="200" alt="球场击掌">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=313)<br>[球场击掌](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=313)<br>@aisima2046 | 按篮球路线分配五个镜头，记清每次出画方向。最后一次靠近镜头的换成手掌，完成击掌。 |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129816918613991424/img/SB3vVU4Z-vuu8ivU.jpg?name=small" width="200" alt="暮色拉焦">](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=301)<br>[暮色拉焦](https://zty5678.github.io/awesome-muse-video-prompts/prompt.html?id=301)<br>@paipiange | 首帧让背景人群清晰，先把焦点移到眼睛，再缓慢靠近。等眼神清晰后才转身离开。 |
@@ -65,4 +67,4 @@
 
 ## 署名与更正
 
-练习是独立撰写的创作建议，并非作者提示词原文。视频保留在创作者原帖中。如需更正或移除，请附原帖链接[提交 Issue](https://github.com/zty5678/awesome-muse-video-prompts/issues/new)。
+提示词为独立编写的复现版本，并非作者原文。视频保留在创作者原帖中。如需更正或移除，请附原帖链接[提交 Issue](https://github.com/zty5678/awesome-muse-video-prompts/issues/new)。

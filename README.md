@@ -2,11 +2,13 @@
 
 English · [简体中文](README_zh.md) · **[Browse the video gallery](https://zty5678.github.io/awesome-muse-video-prompts/)**
 
-30 shot studies for Muse Video. Each pairs a creator’s original post with a new prompting exercise. Try changing **one variable** per run: camera path, timing, light or gesture.
+30 Muse Video examples. Open any cover for the creator’s post and a complete, independently written prompt in English and Chinese.
+
+**Make your own video:** [ImgStyler Muse AI Video Generator](https://imgstyler.com/muse-ai-video-generator) supports videos up to **30 seconds** long.
 
 [Camera paths](#camera-paths) · [Small movements](#small-movements) · [Impossible scenes](#impossible-scenes) · [Time and place](#time-and-place) · [Performance beats](#performance-beats)
 
-[Download the index (JSON / CSV)](https://github.com/zty5678/awesome-muse-video-prompts/releases/tag/v1.0.0) · Select a cover or title for the video and bilingual exercise. X may require sign-in.
+[Download the index (JSON / CSV)](https://github.com/zty5678/awesome-muse-video-prompts/releases/tag/v1.0.0) · X may require sign-in.
 
 ## Camera paths
 
@@ -65,4 +67,4 @@ English · [简体中文](README_zh.md) · **[Browse the video gallery](https://
 
 ## Credits and corrections
 
-These exercises are original suggestions, not transcripts of the creators’ prompts. Videos remain on the creators’ posts. For a correction or removal, [open an issue](https://github.com/zty5678/awesome-muse-video-prompts/issues/new) with the post URL.
+The prompts are independent recreations, not the creators’ original text. Videos remain on the creators’ posts. For a correction or removal, [open an issue](https://github.com/zty5678/awesome-muse-video-prompts/issues/new) with the post URL.
