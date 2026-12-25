@@ -50,6 +50,7 @@ function showDetail(items) {
     $('.prompt-head h2').textContent = t('Full prompt', '完整提示词');
     $('.prompt-text').textContent = field(item, 'prompt');
     $('.copy').textContent = t('Copy prompt', '复制提示词');
+    $('.create-video').textContent = t('Create video on ImgStyler ↗', '前往 ImgStyler 制作视频 ↗');
     $('#credit').textContent = t('Written for this gallery, not the creator’s original prompt.', '本站独立编写的复现版本，非视频作者原文。');
     $('.dialog-links a').textContent = `@${item.creator} · ${t('Open original on X', '在 X 查看原帖')} ↗`;
     $('.footer').textContent = t('Videos belong to their creators. Prompts are independently written for this gallery.', '视频归原作者所有，提示词由本站独立编写。');

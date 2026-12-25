@@ -50,7 +50,10 @@ h1 { margin: 0; font: 700 clamp(52px, 7vw, 96px)/.88 "Barlow Condensed", Impact,
 .prompt-pane { background: var(--panel); }
 .prompt-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 20px 14px; border-bottom: 1px solid var(--line); }
 .prompt-head h2 { margin: 0; font-size: 15px; }
-.copy { flex: none; border: 1px solid var(--accent); background: var(--accent); color: #1d1915; font-size: 13px; font-weight: 700; padding: 8px 12px; }
+.copy, .create-video { border: 1px solid var(--accent); background: var(--accent); color: #1d1915; font-weight: 700; }
+.copy { flex: none; font-size: 13px; padding: 8px 12px; }
+.create-video { display: block; margin: 0 20px 20px; padding: 12px; text-align: center; text-decoration: none; }
+.detail .create-video:hover, .copy:hover { background: var(--text); border-color: var(--text); color: #1d1915; }
 .prompt-text { flex: 1; min-height: 0; margin: 0; padding: 18px 20px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; color: #dfdcd5; font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 .dialog-links { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 14px 20px 18px; border-top: 1px solid var(--line); font-size: 13px; }
 .dialog-links a:hover { color: var(--accent); }
