@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#151515" />
+    <meta name="description" content="Explore 30 Muse Video examples with bilingual prompting exercises and original posts." />
+    <title>Awesome Muse Video Prompts | Video gallery</title>
+    <link rel="preconnect" href="https://pbs.twimg.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="gallery.css" />
+    <script type="module" src="gallery.js"></script>
+  </head>
+  <body>
+    <header class="shell topbar">
+      <a class="brand" href="./">AWESOME <span>MUSE VIDEO</span> PROMPTS</a>
+      <nav aria-label="Site links">
+        <a href="https://github.com/zty5678/awesome-muse-video-prompts">GitHub</a>
+        <button id="language">中文</button>
+      </nav>
+    </header>
+    <main class="shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Muse Video / 30 shot studies</p>
+          <h1 id="page-title">Direct the<br />motion.</h1>
+          <p>Explore 30 creator videos. Open a shot to watch the original post and copy a bilingual prompting exercise.</p>
+        </div>
+        <button class="hero-frame" id="feature">
+          <img src="https://pbs.twimg.com/amplify_video_thumb/2130880274401497088/img/lToyRozXewZtIqN8.jpg?name=large" alt="" />
+          <span class="hero-caption">▶ Coastal railway</span>
+        </button>
+      </section>
+      <section class="toolbar" aria-label="Browse controls">
+        <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+        <input id="search" class="search" type="search" placeholder="Search prompts" aria-label="Search prompts" />
+      </section>
+      <p id="count" class="result-count" aria-live="polite"></p>
+      <section id="grid" class="grid" aria-label="Video prompt gallery"></section>
+    </main>
+    <footer class="shell footer">Videos belong to their creators. Exercises are original suggestions, not verbatim prompts.</footer>
+    <dialog id="viewer" aria-labelledby="viewer-title">
+      <div class="dialog-head"><h2 id="viewer-title"></h2><button id="close" class="close" type="button" aria-label="Close video">×</button></div>
+      <div class="viewer-layout">
+        <div class="video-pane" id="player"></div>
+        <section class="prompt-pane">
+          <div class="prompt-head"><h3></h3><button class="copy"></button></div>
+          <p class="prompt-text"></p>
+          <div class="dialog-links"><a target="_blank" rel="noopener"></a></div>
+        </section>
+      </div>
+    </dialog>
+  </body>
+</html>

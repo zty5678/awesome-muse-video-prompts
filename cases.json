@@ -3,12 +3,13 @@
     "id": 107,
     "category": "Camera paths",
     "category_zh": "运镜路线",
-    "title": "Alpine barrel roll",
-    "title_zh": "高山湖横滚",
+    "title": "FPV alpine barrel roll",
+    "title_zh": "FPV 高山湖横滚",
     "creator": "Aetheron_0x",
     "source": "https://x.com/Aetheron_0x/status/2112961927739785224",
     "prompt_tip": "Skim the flowers for four seconds, roll once over open water, then hold a level horizon for the last three. Specify where the roll ends.",
-    "prompt_tip_zh": "先贴花海飞四秒，到开阔湖面再横滚一周。最后三秒保持地平线水平，给旋转写一个明确的终点。"
+    "prompt_tip_zh": "先贴花海飞四秒，到开阔湖面再横滚一周。最后三秒保持地平线水平，给旋转写一个明确的终点。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2112961809582026752/img/EJYDI2EzhBWV7WKI.jpg?name=small"
   },
   {
     "id": 381,
@@ -19,7 +20,8 @@
     "creator": "yikibug",
     "source": "https://x.com/yikibug/status/2132007615542464536",
     "prompt_tip": "Orbit the ridge and cue a single spoken line when the drone reaches the subject’s face. Finish the move in silence with arms open.",
-    "prompt_tip_zh": "无人机绕山顶人物飞行，转到正面才说一句话。用机位触发表演，最后张开双臂，安静收尾。"
+    "prompt_tip_zh": "无人机绕山顶人物飞行，转到正面才说一句话。用机位触发表演，最后张开双臂，安静收尾。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131931196842237953/img/tcSFFwyRO3uonGg4.jpg?name=small"
   },
   {
     "id": 334,
@@ -30,7 +32,8 @@
     "creator": "web3nuan",
     "source": "https://x.com/web3nuan/status/2130486932094451919",
     "prompt_tip": "Start from a reference frame. Separate the move overhead from the final glance; let the camera settle before the expression changes.",
-    "prompt_tip_zh": "以参考图为首帧，把越过头顶的运动和抬眼分成两拍。先稳住构图，再让微笑出现。"
+    "prompt_tip_zh": "以参考图为首帧，把越过头顶的运动和抬眼分成两拍。先稳住构图，再让微笑出现。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130486329603661824/img/vFpFoSq1x_WuUtzj.jpg?name=small"
   },
   {
     "id": 346,
@@ -41,7 +44,8 @@
     "creator": "JaLLL09877890",
     "source": "https://x.com/JaLLL09877890/status/2130880306982846612",
     "prompt_tip": "Set a low starting height over water. Rise and retreat as the train advances, trading carriage detail for coastline in the final frame.",
-    "prompt_tip_zh": "起点贴近水面，列车前进时镜头同时升高和后撤。明确收尾要看海岸线，而不是看清车厢。"
+    "prompt_tip_zh": "起点贴近水面，列车前进时镜头同时升高和后撤。明确收尾要看海岸线，而不是看清车厢。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130880274401497088/img/lToyRozXewZtIqN8.jpg?name=small"
   },
   {
     "id": 317,
@@ -52,7 +56,8 @@
     "creator": "JunPan712009",
     "source": "https://x.com/JunPan712009/status/2130175733301752021",
     "prompt_tip": "Keep the window viewpoint constant. Let the tunnel exit expose the sunlit peaks instead of cutting to a second landscape shot.",
-    "prompt_tip_zh": "锁定车窗视角，让出隧道时的明暗变化揭开群山，不另切风景镜头。"
+    "prompt_tip_zh": "锁定车窗视角，让出隧道时的明暗变化揭开群山，不另切风景镜头。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130175705262764032/img/dNv8DXFd6GkA_YnV.jpg?name=small"
   },
   {
     "id": 417,
@@ -63,7 +68,8 @@
     "creator": "dd6267368",
     "source": "https://x.com/dd6267368/status/2132449936084193783",
     "prompt_tip": "Track at board height. Reserve slow motion for the jump and keep the puddle reflection visible through landing.",
-    "prompt_tip_zh": "贴近滑板高度跟拍，只在腾空时放慢。让水面霓虹倒影一直留到落地，方便看清运动轨迹。"
+    "prompt_tip_zh": "贴近滑板高度跟拍，只在腾空时放慢。让水面霓虹倒影一直留到落地，方便看清运动轨迹。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132449846468784128/img/wwFsFeTccd1x3e0l.jpg?name=small"
   },
   {
     "id": 83,
@@ -74,7 +80,8 @@
     "creator": "MuseOnRecord",
     "source": "https://x.com/MuseOnRecord/status/2109178613086163011",
     "prompt_tip": "Lock the overhead view. Give the blade one straight pass, then hold on the gap as the two halves slide apart.",
-    "prompt_tip_zh": "固定俯拍，只让刀直线经过一次。刀离开后多留一拍，拍两半沙块滑开形成的缝隙。"
+    "prompt_tip_zh": "固定俯拍，只让刀直线经过一次。刀离开后多留一拍，拍两半沙块滑开形成的缝隙。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109178434652102657/img/WTy6JhDsc6SE2rf7.jpg?name=small"
   },
   {
     "id": 85,
@@ -85,7 +92,8 @@
     "creator": "MuseOnRecord",
     "source": "https://x.com/MuseOnRecord/status/2108113048703762569",
     "prompt_tip": "Keep the paper grain flat and in focus while petals lift. The stationary texture makes the change in depth legible.",
-    "prompt_tip_zh": "让纸纹始终清晰平整，只让花瓣离开纸面。用不动的纹理衬出从平面到立体的变化。"
+    "prompt_tip_zh": "让纸纹始终清晰平整，只让花瓣离开纸面。用不动的纹理衬出从平面到立体的变化。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2108111618207055872/img/WNslAioGNYwArDS7.jpg?name=small"
   },
   {
     "id": 87,
@@ -96,7 +104,8 @@
     "creator": "MuseOnRecord",
     "source": "https://x.com/MuseOnRecord/status/2108695877258731788",
     "prompt_tip": "Give the candle a 90° turn and the camera a slow push. Use a mark in the wood to distinguish the two movements.",
-    "prompt_tip_zh": "让蜡烛只转九十度，镜头只缓慢推进。留下桌面木纹作参照，区分物体旋转与相机移动。"
+    "prompt_tip_zh": "让蜡烛只转九十度，镜头只缓慢推进。留下桌面木纹作参照，区分物体旋转与相机移动。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2108695777526861824/img/4D5oraCjrw-JlbH7.jpg?name=small"
   },
   {
     "id": 111,
@@ -107,7 +116,8 @@
     "creator": "MuseOnRecord",
     "source": "https://x.com/MuseOnRecord/status/2112546217443860523",
     "prompt_tip": "Pick a starting point for the ice and describe branching growth away from it. Backlight the edges against a warmer room.",
-    "prompt_tip_zh": "指定冰晶起点，再写枝杈向外蔓延的方向。用冷色逆光勾边，让暖色室内背景透过空隙。"
+    "prompt_tip_zh": "指定冰晶起点，再写枝杈向外蔓延的方向。用冷色逆光勾边，让暖色室内背景透过空隙。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2112546033242689536/img/v-nZ41cKRYxl7rxy.jpg?name=small"
   },
   {
     "id": 355,
@@ -118,7 +128,8 @@
     "creator": "ke_yi85889",
     "source": "https://x.com/ke_yi85889/status/2131054071293567002",
     "prompt_tip": "Use the reference for identity only. Place the mirror just beside the lens and keep the gaze there throughout the lip-balm stroke.",
-    "prompt_tip_zh": "参考图只锁定人物，不沿用背景。把镜子设在镜头旁边，涂润唇膏时视线始终落在同一点。"
+    "prompt_tip_zh": "参考图只锁定人物，不沿用背景。把镜子设在镜头旁边，涂润唇膏时视线始终落在同一点。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131054006990741504/img/V2p5pbrY2recKIlb.jpg?name=small"
   },
   {
     "id": 159,
@@ -129,7 +140,8 @@
     "creator": "ib7qve",
     "source": "https://x.com/ib7qve/status/2120817685361721390",
     "prompt_tip": "Frame the reader from the chest up. Limit movement to one raised hand and a slight pause before speaking again.",
-    "prompt_tip_zh": "胸部以上正面构图，只安排一次缓慢抬手。把停顿放在下一句之前，让手势带出语气变化。"
+    "prompt_tip_zh": "胸部以上正面构图，只安排一次缓慢抬手。把停顿放在下一句之前，让手势带出语气变化。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2120817632287014912/img/ZmTwuC2Z5jMmFP8U.jpg?name=small"
   },
   {
     "id": 105,
@@ -140,7 +152,8 @@
     "creator": "Fankoai",
     "source": "https://x.com/Fankoai/status/2110173750755041326",
     "prompt_tip": "Leave the banks as dry brush marks. Animate the reflection and the boat so the scene moves without losing the paper surface.",
-    "prompt_tip_zh": "岸边保留干笔笔触，只让月影和小舟流动。把静止区写进提示词，避免整张纸一起变形。"
+    "prompt_tip_zh": "岸边保留干笔笔触，只让月影和小舟流动。把静止区写进提示词，避免整张纸一起变形。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109859980761587712/img/c8xKOyfBGajGjKCP.jpg?name=small"
   },
   {
     "id": 306,
@@ -151,7 +164,8 @@
     "creator": "1984DeJiuCai",
     "source": "https://x.com/1984DeJiuCai/status/2129910262761435431",
     "prompt_tip": "Anchor the foreground with a yellow raincoat. Send rain down and luminous jellyfish up, then widen to reveal the swarm.",
-    "prompt_tip_zh": "用黄色雨衣固定前景，让雨向下、水母向上。最后扩大视野，才交代整群水母的规模。"
+    "prompt_tip_zh": "用黄色雨衣固定前景，让雨向下、水母向上。最后扩大视野，才交代整群水母的规模。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129909856576651264/img/5w1a9gDN1gHhxj-B.jpg?name=small"
   },
   {
     "id": 184,
@@ -162,7 +176,8 @@
     "creator": "orot747701",
     "source": "https://x.com/orot747701/status/2123023742238445829",
     "prompt_tip": "Keep a phone still at street level. Reveal the tentacles behind roofs one at a time so their overlap establishes distance.",
-    "prompt_tip_zh": "街边手机机位不动，让触手依次从屋顶后方出现。用遮挡关系表现远近，不靠变焦制造巨大感。"
+    "prompt_tip_zh": "街边手机机位不动，让触手依次从屋顶后方出现。用遮挡关系表现远近，不靠变焦制造巨大感。",
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2123023717311582208/pu/img/ixkf0_CFKaGZ7cub.jpg?name=small"
   },
   {
     "id": 195,
@@ -173,7 +188,8 @@
     "creator": "orot747701",
     "source": "https://x.com/orot747701/status/2124110226508902889",
     "prompt_tip": "Raise the lantern slowly above the skyline. Ask its warm spill to travel across windows as it climbs.",
-    "prompt_tip_zh": "让灯笼缓慢越过天际线，同时写出暖光如何依次扫过窗户，让环境回应光源的位置。"
+    "prompt_tip_zh": "让灯笼缓慢越过天际线，同时写出暖光如何依次扫过窗户，让环境回应光源的位置。",
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2124110203155079170/pu/img/torbF91MYICuWJnG.jpg?name=small"
   },
   {
     "id": 455,
@@ -184,7 +200,8 @@
     "creator": "aDimensionDoor",
     "source": "https://x.com/aDimensionDoor/status/2133842011450962223",
     "prompt_tip": "Plan three practical-effects setups in the same cartoon space. Break motion at each cut but repeat one prop to connect the shots.",
-    "prompt_tip_zh": "在同一个卡通空间安排三组实体特效。每次跳切打断动作，但保留同一件道具串起场景。"
+    "prompt_tip_zh": "在同一个卡通空间安排三组实体特效。每次跳切打断动作，但保留同一件道具串起场景。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133841959626407937/img/ep6qMB93CGaWpR45.jpg?name=small"
   },
   {
     "id": 119,
@@ -195,7 +212,8 @@
     "creator": "Fankoai",
     "source": "https://x.com/Fankoai/status/2110264341182497186",
     "prompt_tip": "Establish an ordinary refrigerator first. Give only the carton a speaking face and leave the other packages still.",
-    "prompt_tip_zh": "先交代普通冰箱内部，只让牛奶盒长出会说话的脸。其他包装保持静止，突出笑点。"
+    "prompt_tip_zh": "先交代普通冰箱内部，只让牛奶盒长出会说话的脸。其他包装保持静止，突出笑点。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2109860231962640384/img/PFpmUF8J4YrTRsKY.jpg?name=small"
   },
   {
     "id": 179,
@@ -206,7 +224,8 @@
     "creator": "orot747701",
     "source": "https://x.com/orot747701/status/2122558672328950037",
     "prompt_tip": "Fix the aerial framing from excavation to glazing. Keep the surrounding streets unchanged while the construction stages advance.",
-    "prompt_tip_zh": "从开挖到安装玻璃始终固定航拍构图。周边街道不变，用工序的推进表现时间压缩。"
+    "prompt_tip_zh": "从开挖到安装玻璃始终固定航拍构图。周边街道不变，用工序的推进表现时间压缩。",
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2122558639860797440/pu/img/kzsFvVFtrb0BUd4Q.jpg?name=small"
   },
   {
     "id": 365,
@@ -217,7 +236,8 @@
     "creator": "shauan666",
     "source": "https://x.com/shauan666/status/2131258276721618985",
     "prompt_tip": "Maintain one walking tempo and a constant subject size. Change foliage and clothing at footfalls rather than restarting the walk.",
-    "prompt_tip_zh": "保持步频和人物占比，在脚落地时改变树叶与衣着。换季不重启动作，步伐就能连接四段时间。"
+    "prompt_tip_zh": "保持步频和人物占比，在脚落地时改变树叶与衣着。换季不重启动作，步伐就能连接四段时间。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131258193523408896/img/ti-Segx5kg555hYd.jpg?name=small"
   },
   {
     "id": 378,
@@ -228,7 +248,8 @@
     "creator": "PipiPipiaocw",
     "source": "https://x.com/PipiPipiaocw/status/2131774712770654590",
     "prompt_tip": "Cut between tiles, bamboo and a stone bridge. Keep rain audible across every cut and end on ripples rather than a fade.",
-    "prompt_tip_zh": "屋瓦、竹叶、石桥之间用硬切，让雨声跨镜不断。收在水面涟漪上，不用淡出。"
+    "prompt_tip_zh": "屋瓦、竹叶、石桥之间用硬切，让雨声跨镜不断。收在水面涟漪上，不用淡出。",
+    "poster": "https://pbs.twimg.com/media/HZWVvYKbkAA6m2R.jpg?name=small"
   },
   {
     "id": 352,
@@ -239,7 +260,8 @@
     "creator": "xvduoqiang",
     "source": "https://x.com/xvduoqiang/status/2130989320089596211",
     "prompt_tip": "Follow the hiker with a long lens. Give the pole taps and rain separate sounds; end after the distant flash but before thunder.",
-    "prompt_tip_zh": "长焦跟拍登山者，分开写杖尖触岩和雨打衣料的声音。远处闪电亮起后、雷声传来前结束。"
+    "prompt_tip_zh": "长焦跟拍登山者，分开写杖尖触岩和雨打衣料的声音。远处闪电亮起后、雷声传来前结束。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130987911126360064/img/on7uwz64csXZUc2p.jpg?name=small"
   },
   {
     "id": 426,
@@ -250,7 +272,8 @@
     "creator": "Alaricgw",
     "source": "https://x.com/Alaricgw/status/2132561861728211402",
     "prompt_tip": "Look across the ridge from the side. Let headlamps catch nearby snow while both drops disappear into darkness.",
-    "prompt_tip_zh": "从侧面横看山脊，让头灯只照亮近处飞雪。两侧坡面都沉入黑暗，用有限的可见范围表现高度。"
+    "prompt_tip_zh": "从侧面横看山脊，让头灯只照亮近处飞雪。两侧坡面都沉入黑暗，用有限的可见范围表现高度。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132561830426079232/img/lRvVMPlT_HlD8fiw.jpg?name=small"
   },
   {
     "id": 324,
@@ -261,7 +284,8 @@
     "creator": "mycloudtoken",
     "source": "https://x.com/mycloudtoken/status/2130295599534846232",
     "prompt_tip": "Place a yak close to the lens, a walker halfway up the lane and peaks beyond. Give each plane a different speed.",
-    "prompt_tip_zh": "近处放牦牛，中景行人沿坡走远，远山不动。分层指定运动速度，让纵深自然出现。"
+    "prompt_tip_zh": "近处放牦牛，中景行人沿坡走远，远山不动。分层指定运动速度，让纵深自然出现。",
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2130295534598701056/pu/img/WravdhSaKFlWmMua.jpg?name=small"
   },
   {
     "id": 313,
@@ -272,7 +296,8 @@
     "creator": "aisima2046",
     "source": "https://x.com/aisima2046/status/2129999632185074137",
     "prompt_tip": "Map five cuts to the ball’s path. Track which side it leaves on, then replace the ball with an open palm in the last close-up.",
-    "prompt_tip_zh": "按篮球路线分配五个镜头，记清每次出画方向。最后一次靠近镜头的换成手掌，完成击掌。"
+    "prompt_tip_zh": "按篮球路线分配五个镜头，记清每次出画方向。最后一次靠近镜头的换成手掌，完成击掌。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129909539801903104/img/D_r8apYKBT6SoFEY.jpg?name=small"
   },
   {
     "id": 301,
@@ -283,7 +308,8 @@
     "creator": "paipiange",
     "source": "https://x.com/paipiange/status/2129816952256467454",
     "prompt_tip": "Begin with the crowd sharp in the reference frame. Pull focus to the eyes before moving closer; turn away only after focus lands.",
-    "prompt_tip_zh": "首帧让背景人群清晰，先把焦点移到眼睛，再缓慢靠近。等眼神清晰后才转身离开。"
+    "prompt_tip_zh": "首帧让背景人群清晰，先把焦点移到眼睛，再缓慢靠近。等眼神清晰后才转身离开。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129816918613991424/img/SB3vVU4Z-vuu8ivU.jpg?name=small"
   },
   {
     "id": 332,
@@ -294,7 +320,8 @@
     "creator": "yikibug",
     "source": "https://x.com/yikibug/status/2130461172595830891",
     "prompt_tip": "Separate smelling, biting and speaking. Keep the bite mark visible when the roll returns to frame to preserve continuity.",
-    "prompt_tip_zh": "把闻香、咬下、说话拆成三拍。面包再次入画时保留缺口，用道具状态维持连续性。"
+    "prompt_tip_zh": "把闻香、咬下、说话拆成三拍。面包再次入画时保留缺口，用道具状态维持连续性。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2130446300537819136/img/-SKWcUozo5bYUH7c.jpg?name=small"
   },
   {
     "id": 464,
@@ -305,7 +332,8 @@
     "creator": "nuruk_log",
     "source": "https://x.com/nuruk_log/status/2134657073799733529",
     "prompt_tip": "Hold a photo pose until an off-camera friend reveals the recording. Leave a silent beat between realization and laughter.",
-    "prompt_tip_zh": "先维持拍照姿势，等画外朋友提醒正在录像。从反应过来到笑出声之间，留半拍空白。"
+    "prompt_tip_zh": "先维持拍照姿势，等画外朋友提醒正在录像。从反应过来到笑出声之间，留半拍空白。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2134657012814516224/img/SgpAgSXs1ckNblp2.jpg?name=small"
   },
   {
     "id": 453,
@@ -316,7 +344,8 @@
     "creator": "BtcK241918",
     "source": "https://x.com/BtcK241918/status/2133832563102003466",
     "prompt_tip": "Keep both eyelines off camera in an 85 mm two-shot. Use incense drifting through window light as a quiet measure of time.",
-    "prompt_tip_zh": "用 85 毫米双人近景，两人视线都避开镜头。让香烟缓慢穿过窗光，为静止构图提供时间线索。"
+    "prompt_tip_zh": "用 85 毫米双人近景，两人视线都避开镜头。让香烟缓慢穿过窗光，为静止构图提供时间线索。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133831899588259840/img/UlEOmrPlInYRdJr1.jpg?name=small"
   },
   {
     "id": 224,
@@ -327,6 +356,7 @@
     "creator": "7998l201",
     "source": "https://x.com/7998l201/status/2126512347233526096",
     "prompt_tip": "Tie camera recoil to the splash. Hold still for the innocent look, then introduce running shake only when the chase begins.",
-    "prompt_tip_zh": "水溅到镜头时才后仰。装无辜时稳住，等对方跑开再引入追赶的颠簸，让相机也参与表演。"
+    "prompt_tip_zh": "水溅到镜头时才后仰。装无辜时稳住，等对方跑开再引入追赶的颠簸，让相机也参与表演。",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2126511765315792897/img/xy4vVSzz0GsFQDei.jpg?name=small"
   }
 ]

@@ -1,6 +1,6 @@
 # Awesome Muse Video Prompts
 
-English · [简体中文](README_zh.md)
+English · [简体中文](README_zh.md) · **[Browse the video gallery](https://zty5678.github.io/awesome-muse-video-prompts/)**
 
 30 shot studies for Muse Video. Each pairs a creator’s original post with a new prompting exercise. Try changing **one variable** per run: camera path, timing, light or gesture.
 

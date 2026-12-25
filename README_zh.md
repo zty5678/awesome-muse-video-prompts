@@ -1,6 +1,6 @@
 # Awesome Muse Video Prompts
 
-[English](README.md) · 简体中文
+[English](README.md) · 简体中文 · **[打开视频画廊](https://zty5678.github.io/awesome-muse-video-prompts/)**
 
 30 个 Muse Video 镜头练习。每条都附创作者原帖和独立撰写的提示词拆解。复现时每次只改变一个变量：运镜、节奏、光线或动作。
 
