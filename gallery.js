@@ -1,35 +1,69 @@
 const $ = selector => document.querySelector(selector);
-const viewer = $('#viewer');
+const detail = $('#detail');
 const search = $('#search');
-let zh = navigator.language.startsWith('zh');
+let zh = (sessionStorage.getItem('language') || navigator.language).startsWith('zh');
+function bindLanguage(render) {
+  $('#language').onclick = () => {
+    zh = !zh;
+    sessionStorage.setItem('language', zh ? 'zh' : 'en');
+    render();
+  };
+  render();
+}
 const t = (en, cn) => zh ? cn : en;
 const field = (item, key) => item[zh ? `${key}_zh` : key];
 let category = '';
-let widgets;
 
-function loadWidgets() {
-  if (!widgets) {
-    widgets = new Promise((resolve, reject) => {
-      const script = document.createElement('script');
-      script.src = 'https://platform.twitter.com/widgets.js';
-      script.onload = () => window.twttr.ready(api => resolve(api.widgets));
-      script.onerror = reject;
-      document.head.append(script);
+function embed(item) {
+  const mount = $('#player');
+  const poster = $('#preview');
+  poster.querySelector('img').src = item.poster;
+  poster.href = item.source;
+  const script = document.createElement('script');
+  script.src = 'https://platform.twitter.com/widgets.js';
+  script.onload = () => window.twttr.ready(async api => {
+    const post = await api.widgets.createTweet(item.source.split('/').pop(), mount, {
+      theme: 'dark', conversation: 'none', dnt: true, lang: zh ? 'zh-cn' : 'en'
     });
-  }
-  return widgets;
+    if (post) poster.remove();
+  });
+  document.head.append(script);
 }
 
-async function openShot(item) {
+function showDetail(items) {
+  const id = new URLSearchParams(location.search).get('id');
+  const index = items.findIndex(item => String(item.id) === id);
+  const item = items[index];
+  if (!item) {
+    $('#count').textContent = t('Shot not found. Return to the gallery.', '未找到这个案例，请返回画廊。');
+    return;
+  }
+  detail.hidden = false;
+  const title = $('#viewer-title');
+  function renderDetail() {
+    document.documentElement.lang = zh ? 'zh-CN' : 'en';
+    $('#language').textContent = t('中文', 'English');
+    title.textContent = field(item, 'title');
+    document.title = `${title.textContent} | Muse Video Prompts`;
+    $('.eyebrow').textContent = `${field(item, 'category')} / ${index + 1} of ${items.length}`;
+    $('#back').textContent = t('← All shots', '← 返回画廊');
+    $('.prompt-head h2').textContent = t('Prompt exercise', '提示词练习');
+    $('.copy').textContent = t('Copy both', '复制双语');
+    $('.dialog-links a').textContent = `@${item.creator} · ${t('Open original on X', '在 X 查看原帖')} ↗`;
+    $('.footer').textContent = t('Videos belong to their creators. Exercises are original suggestions, not verbatim prompts.', '视频归原作者所有。提示词练习为独立撰写的创作建议，不是原帖逐字转录。');
+    for (const [selector, offset, arrow] of [['#prev', -1, '←'], ['#next', 1, '→']]) {
+      const other = items[(index + offset + items.length) % items.length];
+      const link = $(selector);
+      link.href = shotURL(other);
+      link.textContent = offset < 0 ? `${arrow} ${field(other, 'title')}` : `${field(other, 'title')} ${arrow}`;
+    }
+  }
+  bindLanguage(renderDetail);
   const link = $('.dialog-links a');
   link.href = item.source;
-  link.textContent = `@${item.creator} · ${t('Open original on X', '在 X 查看原帖')} ↗`;
-  $('#viewer-title').textContent = field(item, 'title');
-  $('.prompt-head h3').textContent = t('Prompt exercise', '提示词练习');
   const text = `${item.title}\n${item.prompt_tip}\n\n${item.title_zh}\n${item.prompt_tip_zh}`;
   $('.prompt-text').textContent = text;
   const copy = $('.copy');
-  copy.textContent = t('Copy both', '复制双语');
   copy.onclick = async () => {
     try {
       await navigator.clipboard.writeText(text);
@@ -39,50 +73,24 @@ async function openShot(item) {
       copy.textContent = t('Copy selection manually', '请手动复制选中文本');
     }
   };
-  const mount = document.createElement('div');
-  const status = document.createElement('p');
-  status.textContent = t('Loading X post…', '正在加载 X 原帖…');
-  $('#player').replaceChildren(status, mount);
-  viewer.showModal();
-  $('#player').scrollTop = 0;
-  $('.prompt-text').scrollTop = 0;
-  const fallback = () => {
-    status.textContent = t('Post unavailable here. Open the original on X.', '若原帖无法加载，请点击下方链接在 X 观看。');
-  };
-  const timeout = setTimeout(fallback, 10000);
-  try {
-    const api = await loadWidgets();
-    if (!mount.isConnected) return;
-    const post = await api.createTweet(item.source.split('/').pop(), mount, {
-      theme: 'dark', conversation: 'none', dnt: true, lang: zh ? 'zh-cn' : 'en'
-    });
-    if (post) status.remove();
-    else fallback();
-  } catch {
-    widgets = undefined;
-    fallback();
-  } finally {
-    clearTimeout(timeout);
-  }
+  embed(item);
 }
 
-$('#close').onclick = () => viewer.close();
-viewer.onclose = () => $('#player').replaceChildren();
+const shotURL = item => `prompt.html?id=${item.id}`;
 
 function card(item) {
   const article = document.createElement('article');
   article.className = 'card';
-  article.innerHTML = `<button class="card-button"><span class="poster"><img loading="lazy" alt=""><span class="play" aria-hidden="true">▶</span></span><h2></h2></button><p class="card-meta"></p>`;
+  article.innerHTML = `<a class="card-button"><span class="poster"><img loading="lazy" alt=""><span class="play" aria-hidden="true">▶</span></span><h2></h2></a><p class="card-meta"></p>`;
   article.querySelector('img').src = item.poster;
   article.querySelector('h2').textContent = field(item, 'title');
-  article.querySelector('button').onclick = () => openShot(item);
+  article.querySelector('a').href = shotURL(item);
   article.querySelector('p').textContent = `@${item.creator} · ${field(item, 'category')}`;
   return article;
 }
 
 function init(items) {
   const feature = items.find(item => item.id === 346);
-  $('#feature').onclick = () => openShot(feature);
   const categories = new Map(items.map(item => [item.category, item.category_zh]));
   function filter() {
     const term = search.value.trim().toLowerCase().replace(/^@/, '');
@@ -120,10 +128,9 @@ function init(items) {
     filter();
   }
   search.oninput = filter;
-  $('#language').onclick = () => { zh = !zh; render(); };
-  render();
+  bindLanguage(render);
 }
 
-fetch('cases.json').then(response => response.json()).then(init, () => {
+fetch('cases.json').then(response => response.json()).then(detail ? showDetail : init, () => {
   $('#count').textContent = t('Could not load the gallery. Reload this page.', '案例加载失败，请刷新页面。');
 });
