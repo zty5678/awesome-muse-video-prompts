@@ -106,6 +106,14 @@ function card(item) {
 }
 
 function init(items) {
+  const grid = $('#grid');
+  const rowHeight = parseFloat(getComputedStyle(grid).gridAutoRows);
+  // Reserve enough grid rows as lazy posters load and titles rewrap.
+  const masonry = new ResizeObserver(entries => {
+    for (const { target, borderBoxSize } of entries) {
+      target.style.gridRowEnd = `span ${Math.ceil(borderBoxSize[0].blockSize / rowHeight)}`;
+    }
+  });
   const feature = items.find(item => item.id === 346) || items[0];
   const categories = new Map(items.map(item => [item.category, item.category_zh]));
   function filter() {
@@ -113,7 +121,9 @@ function init(items) {
     const results = items.filter(item => (!category || item.category === category) &&
       [String(item.id), item.title, item.title_zh, item.creator, item.prompt, item.category, item.category_zh]
         .some(value => value.toLowerCase().includes(term)));
-    $('#grid').replaceChildren(...results.map(card));
+    masonry.disconnect();
+    grid.replaceChildren(...results.map(card));
+    for (const article of grid.children) masonry.observe(article, { box: 'border-box' });
     $('#count').textContent = results.length ? t(`${results.length} shots`, `${results.length} 个镜头`) :
       t('No matches. Try another search or category.', '没有匹配的镜头，请更换关键词或分类。');
   }

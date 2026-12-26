@@ -17,8 +17,8 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .eyebrow { margin: 0 0 15px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 h1 { margin: 0; font: 700 clamp(52px, 7vw, 96px)/.88 "Barlow Condensed", Impact, sans-serif; letter-spacing: -.02em; text-transform: uppercase; }
 .hero-copy > p:last-child { max-width: 450px; margin: 24px 0 0; color: var(--muted); font-size: 16px; }
-.hero-frame { aspect-ratio: 21/9; position: relative; overflow: hidden; background: #292724; }
-.hero-frame img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.hero-frame { position: relative; background: #292724; }
+.hero-frame img, .poster img { display: block; width: 100%; height: auto; aspect-ratio: auto 16/9; }
 .hero-frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.62), transparent 55%); }
 .hero-caption { position: absolute; z-index: 1; left: 24px; bottom: 20px; font-weight: 600; }
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding: 24px 0; border-top: 1px solid var(--line); }
@@ -27,12 +27,11 @@ h1 { margin: 0; font: 700 clamp(52px, 7vw, 96px)/.88 "Barlow Condensed", Impact,
 .filter[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #1d1915; font-weight: 700; }
 .search { min-width: min(100%, 230px); padding: 9px 12px; border: 1px solid var(--line); border-radius: 0; background: var(--panel); color: var(--text); }
 .result-count { color: var(--muted); font-size: 13px; margin: 4px 0 18px; }
-.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 16px; padding-bottom: 80px; }
-.card { min-width: 0; }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 4px; align-items: start; column-gap: 16px; padding-bottom: 50px; }
+/* Keep offscreen posters lazy before the first ResizeObserver measurement. */
+.card { grid-row-end: span 80; min-width: 0; padding-bottom: 30px; overflow-wrap: anywhere; }
 .card-button { width: 100%; display: block; padding: 0; border: 0; background: transparent; text-align: left; color: inherit; }
-.poster { display: block; position: relative; aspect-ratio: 16/9; overflow: hidden; background: var(--panel); }
-.poster img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .25s ease; }
-.card-button:hover img { transform: scale(1.04); }
+.poster { display: block; position: relative; background: var(--panel); }
 .play { position: absolute; left: 14px; bottom: 14px; display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.75); border-radius: 50%; background: rgba(22,22,22,.55); font-size: 15px; }
 .card h2 { margin: 12px 0 2px; font-size: 15px; line-height: 1.25; }
 .card-meta { margin: 0; color: var(--muted); font-size: 12px; }
@@ -59,9 +58,8 @@ h1 { margin: 0; font: 700 clamp(52px, 7vw, 96px)/.88 "Barlow Condensed", Impact,
 .dialog-links a:hover { color: var(--accent); }
 @media (max-width: 1000px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .hero { grid-template-columns: 1fr; } }
 @media (max-width: 860px) { .viewer-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; } #player { max-height: 56vh; } }
-@media (max-width: 680px) { .shell { width: min(100% - 28px, 1500px); } .topbar nav { gap: 12px; } .hero { gap: 20px; padding-top: 36px; } .hero-frame { aspect-ratio: 16/9; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 10px; } .card h2 { font-size: 14px; } .toolbar { align-items: stretch; } .search { width: 100%; } }
-@media (max-width: 430px) { .grid { grid-template-columns: 1fr; } }
-@media (prefers-reduced-motion: reduce) { .poster img { transition: none; } }
+@media (max-width: 680px) { .shell { width: min(100% - 28px, 1500px); } .topbar nav { gap: 12px; } .hero { gap: 20px; padding-top: 36px; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 10px; } .card { padding-bottom: 22px; } .card h2 { font-size: 14px; } .toolbar { align-items: stretch; } .search { width: 100%; } }
+@media (max-width: 430px) { .grid { display: block; } }
 
 ::selection { background: var(--accent); color: #151515; }
 body { scrollbar-color: var(--line) var(--bg); }
