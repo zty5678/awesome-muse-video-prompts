@@ -19,10 +19,24 @@ function embed(item) {
   const poster = $('#preview');
   poster.querySelector('img').src = item.poster;
   poster.href = item.source;
+  if (item.video) {
+    const video = document.createElement('video');
+    video.src = item.video;
+    video.poster = item.poster;
+    video.controls = true;
+    video.playsInline = true;
+    video.preload = 'metadata';
+    video.style.width = '100%';
+    mount.replaceChildren(video);
+    poster.remove();
+    return;
+  }
+  const status = item.source.match(/(?:x|twitter)\.com\/[^/]+\/status\/(\d+)/);
+  if (!status) return;
   const script = document.createElement('script');
   script.src = 'https://platform.twitter.com/widgets.js';
   script.onload = () => window.twttr.ready(async api => {
-    const post = await api.widgets.createTweet(item.source.split('/').pop(), mount, {
+    const post = await api.widgets.createTweet(status[1], mount, {
       theme: 'dark', conversation: 'none', dnt: true, lang: zh ? 'zh-cn' : 'en'
     });
     if (post) poster.remove();
@@ -48,12 +62,13 @@ function showDetail(items) {
     $('.eyebrow').textContent = `${field(item, 'category')} / ${index + 1} of ${items.length}`;
     $('#back').textContent = t('← All shots', '← 返回画廊');
     $('.prompt-head h2').textContent = t('Full prompt', '完整提示词');
-    $('.prompt-text').textContent = field(item, 'prompt');
+    $('.prompt-text').textContent = item.prompt;
     $('.copy').textContent = t('Copy prompt', '复制提示词');
     $('.create-video').textContent = t('Create video on ImgStyler ↗', '前往 ImgStyler 制作视频 ↗');
-    $('#credit').textContent = t('Written for this gallery, not the creator’s original prompt.', '本站独立编写的复现版本，非视频作者原文。');
-    $('.dialog-links a').textContent = `@${item.creator} · ${t('Open original on X', '在 X 查看原帖')} ↗`;
-    $('.footer').textContent = t('Videos belong to their creators. Prompts are independently written for this gallery.', '视频归原作者所有，提示词由本站独立编写。');
+    $('#credit').textContent = t('Original prompt, verbatim from the linked post.', '原帖提示词原文，逐字保留。');
+    const onX = /(?:x|twitter)\.com\//.test(item.source);
+    $('.dialog-links a').textContent = onX ? t('Open original post on X', '在 X 查看原帖') + ' ↗' : t('Open original source', '查看原始出处') + ' ↗';
+    $('.footer').textContent = t('Videos and prompts belong to their creators. Prompts are reproduced verbatim from the original posts.', '视频与提示词归原作者所有，提示词按原帖原文逐字保留。');
     for (const [selector, offset, arrow] of [['#prev', -1, '←'], ['#next', 1, '→']]) {
       const other = items[(index + offset + items.length) % items.length];
       const link = $(selector);
@@ -67,7 +82,7 @@ function showDetail(items) {
   const copy = $('.copy');
   copy.onclick = async () => {
     try {
-      await navigator.clipboard.writeText(field(item, 'prompt'));
+      await navigator.clipboard.writeText(item.prompt);
       copy.textContent = t('Copied', '已复制');
     } catch {
       window.getSelection().selectAllChildren($('.prompt-text'));
@@ -86,17 +101,17 @@ function card(item) {
   article.querySelector('img').src = item.poster;
   article.querySelector('h2').textContent = field(item, 'title');
   article.querySelector('a').href = shotURL(item);
-  article.querySelector('p').textContent = `@${item.creator} · ${field(item, 'category')}`;
+  article.querySelector('p').textContent = `#${item.id} · ${field(item, 'category')}`;
   return article;
 }
 
 function init(items) {
-  const feature = items.find(item => item.id === 346);
+  const feature = items.find(item => item.id === 346) || items[0];
   const categories = new Map(items.map(item => [item.category, item.category_zh]));
   function filter() {
     const term = search.value.trim().toLowerCase().replace(/^@/, '');
     const results = items.filter(item => (!category || item.category === category) &&
-      [item.title, item.title_zh, item.creator, item.prompt, item.prompt_zh, item.category, item.category_zh]
+      [String(item.id), item.title, item.title_zh, item.creator, item.prompt, item.category, item.category_zh]
         .some(value => value.toLowerCase().includes(term)));
     $('#grid').replaceChildren(...results.map(card));
     $('#count').textContent = results.length ? t(`${results.length} shots`, `${results.length} 个镜头`) :
@@ -105,11 +120,11 @@ function init(items) {
   function render() {
     document.documentElement.lang = zh ? 'zh-CN' : 'en';
     $('#language').textContent = t('中文', 'English');
-    $('.eyebrow').textContent = t('Muse Video / 30 prompts', 'Muse Video / 30 组提示词');
+    $('.eyebrow').textContent = t(`Muse Video / ${items.length} prompts`, `Muse Video / ${items.length} 组提示词`);
     $('h1').innerHTML = t('Direct the<br>motion.', '用文字<br>调度镜头');
-    $('.hero-copy p:last-child').textContent = t('Explore 30 creator videos. Open a shot to watch the original post and copy a full prompt in English or Chinese.', '精选 30 个视频案例。打开详情页观看原帖，切换中英文，复制完整提示词。');
+    $('.hero-copy p:last-child').textContent = t(`Explore ${items.length} creator videos. Open a shot to watch the original post and copy the original prompt.`, `收录 ${items.length} 个视频案例。打开详情页观看原帖，复制原帖提示词原文。`);
     $('.hero-caption').textContent = `▶ ${field(feature, 'title')}`;
-    $('.footer').textContent = t('Videos belong to their creators. Prompts are independently written for this gallery.', '视频归原作者所有，提示词由本站独立编写。');
+    $('.footer').textContent = t('Videos and prompts belong to their creators. Prompts are reproduced verbatim from the original posts.', '视频与提示词归原作者所有，提示词按原帖原文逐字保留。');
     search.placeholder = t('Search prompts or creators', '搜索提示词或作者');
     search.setAttribute('aria-label', search.placeholder);
     $('#filters').replaceChildren();
@@ -132,6 +147,6 @@ function init(items) {
   bindLanguage(render);
 }
 
-fetch('cases.json?v=3').then(response => response.json()).then(detail ? showDetail : init, () => {
+fetch('cases.json?v=4').then(response => response.json()).then(detail ? showDetail : init, () => {
   $('#count').textContent = t('Could not load the gallery. Reload this page.', '案例加载失败，请刷新页面。');
 });
