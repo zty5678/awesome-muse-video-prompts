@@ -2,46 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#151515" />
-    <meta name="description" content="Watch a Muse Video example and copy its original prompt." />
-    <title>Awesome Muse Video Prompts | Shot details</title>
-    <link rel="preconnect" href="https://pbs.twimg.com" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="gallery.css?v=4" />
-    <script type="module" src="gallery.js?v=5"></script>
+    <title>Awesome Muse Video Prompts</title>
+    <script>location.replace('./' + location.search + location.hash);</script>
   </head>
-  <body>
-    <header class="shell topbar">
-      <a class="brand" href="./">AWESOME <span>MUSE VIDEO</span> PROMPTS</a>
-      <nav aria-label="Site links">
-        <a href="https://github.com/zty5678/awesome-muse-video-prompts">GitHub</a>
-        <button id="language">中文</button>
-      </nav>
-    </header>
-    <main class="shell detail">
-      <nav><a href="./?v=2" id="back">← All shots</a></nav>
-      <p id="count" role="status"></p>
-      <article id="detail" hidden>
-        <p class="eyebrow"></p>
-        <h1 id="viewer-title"></h1>
-        <div class="viewer-layout">
-          <div class="video-pane">
-            <a id="preview" target="_blank" rel="noopener"><img alt="Open video on X"></a>
-            <div id="player"></div>
-          </div>
-          <section class="prompt-pane">
-            <div class="prompt-head"><h2></h2><button class="copy"></button></div>
-            <p class="prompt-text"></p>
-            <a class="create-video" href="https://imgstyler.com/muse-ai-video-generator" target="_blank" rel="noopener">Create video on ImgStyler ↗</a>
-            <div class="dialog-links"><span id="credit"></span><a target="_blank" rel="noopener"></a></div>
-          </section>
-        </div>
-        <nav><a id="prev" rel="prev"></a><a id="next" rel="next"></a></nav>
-      </article>
-    </main>
-    <footer class="shell footer"></footer>
-  </body>
+  <body><a href="./">Open the Muse Video gallery</a></body>
 </html>

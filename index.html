@@ -10,8 +10,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="gallery.css?v=3" />
-    <script type="module" src="gallery.js?v=6"></script>
+    <link rel="stylesheet" href="gallery.css?v=5" />
+    <script type="module" src="gallery.js?v=7"></script>
   </head>
   <body>
     <header class="shell topbar">
@@ -28,7 +28,7 @@
           <h1 id="page-title">Direct the<br />motion.</h1>
           <p>Explore 396 creator videos. Open a shot to watch the original post and copy the original prompt.</p>
         </div>
-        <a class="hero-frame" href="prompt.html?id=346">
+        <a class="hero-frame" href="?id=346" aria-haspopup="dialog">
           <img src="https://pbs.twimg.com/amplify_video_thumb/2130880274401497088/img/lToyRozXewZtIqN8.jpg?name=large" alt="" />
           <span class="hero-caption">▶ Coastal railway</span>
         </a>
@@ -41,5 +41,28 @@
       <section id="grid" class="grid" aria-label="Video prompt gallery"></section>
     </main>
     <footer class="shell footer">Videos and prompts belong to their creators. Prompts are reproduced verbatim from the original posts.</footer>
+    <dialog id="detail" class="detail" aria-labelledby="viewer-title">
+      <header class="viewer-bar">
+        <span class="eyebrow"></span>
+        <button id="close" aria-label="Close" autofocus>
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </button>
+      </header>
+      <div class="viewer-body">
+        <h2 id="viewer-title"></h2>
+        <div class="viewer-layout">
+          <div class="video-pane"></div>
+          <section class="prompt-pane">
+            <div class="prompt-head"><h3></h3><button class="copy"></button></div>
+            <p class="prompt-text"></p>
+            <a class="create-video" href="https://imgstyler.com/muse-ai-video-generator" target="_blank" rel="noopener"></a>
+            <div class="dialog-links"><span id="credit"></span><a target="_blank" rel="noopener"></a></div>
+          </section>
+        </div>
+        <nav><a id="prev" rel="prev"></a><a id="next" rel="next"></a></nav>
+      </div>
+    </dialog>
   </body>
 </html>
